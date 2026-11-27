@@ -2,7 +2,7 @@
 
 Practical notes, checklists and templates for writing code **with** an AI assistant without losing control of the codebase.
 
-I wrote these notes while building [brdocs](https://github.com/srmatheusbr221/brdocs), [envguard](https://github.com/srmatheusbr221/envguard) and [mdlinks](https://github.com/srmatheusbr221/mdlinks) together with Claude Code. They collect the habits I want to keep (and the checks I want other contributors to apply to my own code).
+I wrote these notes while building [brdocs](https://github.com/srmatheusbr221/brdocs), [envguard](https://github.com/srmatheusbr221/envguard) and [mdlinks](https://github.com/srmatheusbr221/mdlinks). They collect the habits I want to keep (and the checks I want other contributors to apply to my own code).
 
 This is not a prompt collection that promises 10x anything. It's a small set of habits, plus copy-pasteable files. It's young, so expect it to change as more real experience gets added to the [failure log](docs/06-failure-log.md).
 
@@ -34,10 +34,6 @@ Templates you can copy:
 ## Contributing
 
 Notes from your own experience are the most useful thing here, especially things that **didn't** work. See [CONTRIBUTING.md](CONTRIBUTING.md). Open an issue before writing a whole new chapter.
-
-## About how this repo was made
-
-The notes were drafted with an AI assistant (Claude Code) and then edited by me. Parts of it are general good practice rather than lessons only I learned, and where something is based on a real incident it says so in the failure log. If you spot a claim that isn't backed by experience or evidence, open an issue.
 
 ## License
 

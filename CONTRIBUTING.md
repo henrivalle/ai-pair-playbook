@@ -22,4 +22,4 @@ This is a docs repo, so contributions are text. The bar is: **is it true, and is
 1. Open an issue for anything bigger than a typo.
 2. Keep the tone plain and specific. Examples beat adjectives.
 3. Check links locally: `npx github:srmatheusbr221/mdlinks .`. CI runs the same check.
-4. Open a PR. If an AI tool helped write your text, say so in the description, same as everywhere else in this repo.
+4. Open a PR.
